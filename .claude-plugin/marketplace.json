@@ -1,0 +1,17 @@
+{
+  "name": "publishable-skills",
+  "description": "Evidence-led daily execution skills.",
+  "owner": { "name": "Contributors" },
+  "plugins": [
+    {
+      "name": "daily-contract",
+      "description": "Gated morning brief and evidence-led evening close.",
+      "source": "./skills/daily-contract"
+    },
+    {
+      "name": "say-do-gap",
+      "description": "Compare stated commitments with observable behaviour.",
+      "source": "./skills/say-do-gap"
+    }
+  ]
+}
