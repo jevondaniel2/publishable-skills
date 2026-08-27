@@ -2,18 +2,21 @@
 name: daily-contract
 description: Build a gated daily brief from priorities, loops, and calendar edges.
 version: 0.1.0
-author: Contributors, Hermes Agent
+author: Contributors
 license: MIT
 platforms: [linux, macos, windows]
 metadata:
-  hermes:
-    tags: [productivity, priorities, intent, calendar]
-    related_skills: []
+  tags: [productivity, priorities, intent, calendar]
+  related_skills: []
 ---
 
 # Daily Contract Skill
 
 Use this skill to make the day legible without pretending the machine knows the user's intent. It produces a concise morning contract and can capture an evening close as evidence; it does not fill in reflection or change external systems.
+
+## Agent compatibility
+
+This is a host-neutral Markdown procedure. Ask the host agent to inspect connected sources, label each connector as live, cached, unavailable, or not connected, and report unavailable connectors. Do not assume a particular agent, model, provider, API, CLI, or notes/calendar/task product.
 
 ## When to Use
 

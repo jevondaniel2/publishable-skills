@@ -1,6 +1,6 @@
 {
   "name": "publishable-skills",
-  "description": "Evidence-led daily execution skills.",
+  "description": "Optional Claude Code distribution adapter for evidence-led daily execution skills; Markdown files are the source of truth.",
   "owner": { "name": "Contributors" },
   "plugins": [
     {

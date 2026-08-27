@@ -2,18 +2,21 @@
 name: say-do-gap
 description: Compare stated commitments with observable behaviour and evidence.
 version: 0.1.0
-author: Contributors, Hermes Agent
+author: Contributors
 license: MIT
 platforms: [linux, macos, windows]
 metadata:
-  hermes:
-    tags: [accountability, evidence, commitments, review]
-    related_skills: [daily-contract]
+  tags: [accountability, evidence, commitments, review]
+  related_skills: [daily-contract]
 ---
 
 # Say-Do Gap Skill
 
 Use this skill to compare what a person said they would do with what the available record shows. It states gaps plainly and preserves uncertainty; it does not coach, soothe, moralise, diagnose causes, or invent evidence.
+
+## Agent compatibility
+
+This is a host-neutral Markdown procedure. Ask the host agent to inspect connected sources, label each connector as available, missing, stale, or inaccessible, and report unavailable connectors. Do not assume a particular agent, model, provider, API, CLI, or records product.
 
 ## When to Use
 
